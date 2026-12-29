@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Zuhuur Abdillahi | Personal Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --navy: #071a3a;
+    --blue: #1769e0;
+    --light-blue: #eaf2ff;
+    --white: #ffffff;
+    --gray: #64748b;
+    --dark: #172b4d;
+    --background: #f7f9fd;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--background);
+    color: var(--dark);
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    width: 88%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* NAVIGATION */
+
+header {
+    background: var(--navy);
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: #4c9aff;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #e4ecfa;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: #63a8ff;
+}
+
+.menu-btn {
+    display: none;
+    color: white;
+    font-size: 27px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    background:
+        radial-gradient(circle at 80% 40%, #164b91 0%, transparent 35%),
+        linear-gradient(120deg, #06152f, #0b2854);
+    color: white;
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    padding: 75px 0;
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.eyebrow {
+    color: #72b3ff;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #55a1ff;
+}
+
+.hero-subtitle {
+    font-size: 19px;
+    color: #c4d8f4;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    color: #d1dced;
+    line-height: 1.9;
+    font-size: 15px;
+    max-width: 520px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn {
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 14px;
+    display: inline-block;
+    transition: .3s;
+}
+
+.btn-primary {
+    background: var(--blue);
+    color: white;
+}
+
+.btn-outline {
+    border: 1px solid white;
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    opacity: .9;
+}
+
+.hero-image {
+    width: 420px;
+    height: 490px;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 180px 180px 35px 35px;
+    border: 5px solid #4b9aff;
+    box-shadow: 0 20px 60px #00000055;
+}
+
+.image-decoration {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 2px solid #4b9aff;
+    border-radius: 180px 180px 35px 35px;
+    top: 15px;
+    left: 15px;
+    z-index: -1;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 85px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: var(--navy);
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+.line {
+    width: 55px;
+    height: 4px;
+    background: var(--blue);
+    margin: 15px auto;
+    border-radius: 10px;
+}
+
+/* ABOUT */
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.about-photo {
+    height: 430px;
+}
+
+.about-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 25px;
+    box-shadow: 15px 15px 0 #d9e8ff;
+}
+
+.about-text h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: var(--navy);
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    color: var(--gray);
+    line-height: 2;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.about-tag {
+    display: inline-block;
+    background: var(--light-blue);
+    color: var(--blue);
+    padding: 9px 15px;
+    border-radius: 20px;
+    margin: 5px 5px 5px 0;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* EDUCATION */
+
+.education {
+    background: #edf3fc;
+}
+
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.education-card {
+    background: white;
+    padding: 27px;
+    border-radius: 15px;
+    border-left: 4px solid var(--blue);
+    box-shadow: 0 5px 25px #071a3a08;
+    transition: .3s;
+}
+
+.education-card:hover {
+    transform: translateY(-5px);
+}
+
+.education-card .icon {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.education-card h3 {
+    color: var(--navy);
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.education-card p {
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* SKILLS */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.skill-card {
+    background: white;
+    border: 1px solid #e8eef8;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    transition: .3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 35px #071a3a12;
+}
+
+.skill-card .icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.skill-card h3 {
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    color: var(--gray);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* INTERESTS */
+
+.interests {
+    background: var(--navy);
+}
+
+.interests .section-heading h2 {
+    color: white;
+}
+
+.interests .section-heading p {
+    color: #b9cbe5;
+}
+
+.interests-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.interest-card {
+    background: #102c57;
+    border: 1px solid #254b80;
+    padding: 30px 15px;
+    border-radius: 16px;
+    text-align: center;
+    transition: .3s;
+}
+
+.interest-card:hover {
+    background: #17427e;
+    transform: translateY(-7px);
+}
+
+.interest-card .icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.interest-card h3 {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.interest-card p {
+    color: #bdcde4;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* LANGUAGE */
+
+.language-card {
+    max-width: 550px;
+    margin: auto;
+    background: white;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 5px 25px #071a3a0c;
+}
+
+.language-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-bottom: 1px solid #edf1f7;
+}
+
+.language-row:last-child {
+    border-bottom: none;
+}
+
+.language-row span:first-child {
+    font-weight: 700;
+    color: var(--navy);
+}
+
+.language-row span:last-child {
+    color: var(--blue);
+    font-size: 13px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: #edf3fc;
+    text-align: center;
+}
+
+.contact-box {
+    max-width: 650px;
+    margin: auto;
+}
+
+.contact-box p {
+    color: var(--gray);
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.contact-box .btn {
+    margin: 7px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #06152f;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.footer-logo span {
+    color: #55a1ff;
+}
+
+footer p {
+    color: #aebfd8;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+
+    .hero-content {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero-description {
+        margin: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 310px;
+        height: 370px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .about-photo {
+        max-width: 400px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .interests-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 650px) {
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: var(--navy);
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+        gap: 22px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .hero {
+        min-height: auto;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-image {
+        width: 260px;
+        height: 320px;
+    }
+
+    .education-grid,
+    .skills-grid,
+    .interests-grid {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 65px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 31px;
+    }
+
+    .container {
+        width: 90%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+    <div class="container navbar">
+
+        <a href="#home" class="logo">
+            ZUHUUR<span>.</span>
+        </a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Open navigation">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#interests">Interests</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </div>
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="container hero-content">
+
+        <div class="hero-text">
+
+            <p class="eyebrow">WELCOME TO MY PERSONAL PORTFOLIO</p>
+
+            <h1>
+                Hello, I'm <span>Zuhuur Abdillahi</span>
+            </h1>
+
+            <p class="hero-subtitle">
+                Computer Science Student | Creative Soul
+            </p>
+
+            <p class="hero-description">
+                I am a Senior Computer Science student at the
+                University of Hargeisa. I am passionate about
+                technology, networking, fashion design, henna
+                art and makeup.
+                <br><br>
+                Dream. Learn. Create.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#about" class="btn btn-primary">
+                    Discover More →
+                </a>
+
+                <a href="#contact" class="btn btn-outline">
+                    Contact Me
+                </a>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="profile.jpg" alt="Zuhuur Abdillahi">
+            <div class="image-decoration"></div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>About Me</h2>
+            <div class="line"></div>
+            <p>Get to know a little about my journey.</p>
+        </div>
+
+        <div class="about-content">
+
+            <div class="about-photo">
+                <img src="profile.jpg" alt="Portrait of Zuhuur Abdillahi">
+            </div>
+
+            <div class="about-text">
+
+                <h3>Who Is Zuhuur?</h3>
+
+                <p>
+                    My name is Zuhuur Abdillahi. I am a Senior
+                    Computer Science student at the University
+                    of Hargeisa.
+                </p>
+
+                <p>
+                    I enjoy learning about technology, especially
+                    networking. I am interested in exploring new
+                    ideas and developing my knowledge in the
+                    world of computing.
+                </p>
+
+                <p>
+                    Outside technology, I love creative arts,
+                    particularly fashion design, henna art and
+                    makeup. These interests allow me to explore
+                    creativity and artistic expression.
+                </p>
+
+                <p>
+                    My goal is to keep learning, growing and
+                    building a future that combines technology
+                    with creativity.
+                </p>
+
+                <span class="about-tag">Computer Science</span>
+                <span class="about-tag">Networking</span>
+                <span class="about-tag">Creative Arts</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION SECTION -->
+
+<section class="education" id="education">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>My Education</h2>
+            <div class="line"></div>
+            <p>My educational journey and achievements.</p>
+        </div>
+
+        <div class="education-grid">
+
+            <div class="education-card">
+                <div class="icon">🎓</div>
+                <h3>University Education</h3>
+                <p>University of Hargeisa</p>
+                <p>Computer Science – Senior</p>
+            </div>
+
+            <div class="education-card">
+                <div class="icon">🏫</div>
+                <h3>Secondary Education</h3>
+                <p>Noradin Girls High School</p>
+            </div>
+
+            <div class="education-card">
+                <div class="icon">📚</div>
+                <h3>Primary Education</h3>
+                <p>School of Tomorrow</p>
+            </div>
+
+            <div class="education-card">
+                <div class="icon">📖</div>
+                <h3>Qur'an Education</h3>
+                <p>Completed the Holy Qur'an.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS SECTION -->
+
+<section id="skills">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>My Technical Interests</h2>
+            <div class="line"></div>
+            <p>Areas I enjoy exploring and learning about.</p>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <div class="icon">💻</div>
+                <h3>Computer Science</h3>
+                <p>
+                    Exploring computer science concepts
+                    and modern technology.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🌐</div>
+                <h3>Networking</h3>
+                <p>
+                    Interested in computer networks,
+                    connectivity and network technologies.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🖥️</div>
+                <h3>Web Development</h3>
+                <p>
+                    Exploring website development
+                    and digital technologies.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- INTERESTS SECTION -->
+
+<section class="interests" id="interests">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>My Creative World</h2>
+            <div class="line"></div>
+            <p>Creativity is another part of my journey.</p>
+        </div>
+
+        <div class="interests-grid">
+
+            <div class="interest-card">
+                <div class="icon">👗</div>
+                <h3>Fashion Design</h3>
+                <p>
+                    Exploring fashion styles,
+                    clothing designs and creativity.
+                </p>
+            </div>
+
+            <div class="interest-card">
+                <div class="icon">🌺</div>
+                <h3>Henna Art</h3>
+                <p>
+                    Appreciating beautiful henna
+                    patterns and traditional art.
+                </p>
+            </div>
+
+            <div class="interest-card">
+                <div class="icon">💄</div>
+                <h3>Makeup</h3>
+                <p>
+                    Interested in makeup artistry
+                    and creative beauty styles.
+                </p>
+            </div>
+
+            <div class="interest-card">
+                <div class="icon">🎨</div>
+                <h3>Arts & Design</h3>
+                <p>
+                    Exploring artistic ideas,
+                    colors and creative expression.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- LANGUAGES -->
+
+<section id="languages">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Languages</h2>
+            <div class="line"></div>
+            <p>Languages I communicate in.</p>
+        </div>
+
+        <div class="language-card">
+
+            <div class="language-row">
+                <span>Somali</span>
+                <span>Native</span>
+            </div>
+
+            <div class="language-row">
+                <span>English</span>
+                <span>Basic</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Get In Touch</h2>
+            <div class="line"></div>
+            <p>Thank you for visiting my personal portfolio.</p>
+        </div>
+
+        <div class="contact-box">
+
+            <p>
+                I appreciate your interest in my journey.
+                Feel free to connect with me and explore
+                my world of technology and creativity.
+            </p>
+
+            <a href="#home" class="btn btn-primary">
+                Back to Home ↑
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-logo">
+        Zuhuur <span>Abdillahi.</span>
+    </div>
+
+    <p>Dream. Learn. Create.</p>
+
+    <p>
+        © 2026 Zuhuur Abdillahi.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function() {
+    navLinks.classList.toggle("active");
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", function() {
+        navLinks.classList.remove("active");
+    });
+});
+
+</script>
+
+</body>
+</html>
